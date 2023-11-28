@@ -47,7 +47,7 @@ En el momento que deseemos volver a la versión anterior es tan fácil como diri
 
 ![image](https://github.com/jberrod2109/seguridad2/assets/146191304/40e213ed-f7cb-46ce-ba19-eb09f145a777)
 
-![image](https://github.com/jberrod2109/seguridad2/assets/146191304/3a1783ab-1a9d-4a77-a2ed-488d8c9288a4)
+
 
 
 

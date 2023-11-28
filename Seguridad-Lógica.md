@@ -34,7 +34,17 @@ En primer lugar unificaremos los ficheros donde se almacenan de forma segura las
 
 ![image](https://github.com/jberrod2109/seguridad2/assets/146191304/8de1856d-8ad3-45b0-a5c1-fa36bfe140ff)
 
+Accedemos a la ruta de la carpeta que acabamos de crear y usamos el comando 
 
+jonh --format=crypt ./contrase.out
+
+nos dice el nombre de usuario y la contraseña 
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/4fcd3b64-00c6-4af9-a88c-9d1294bff07d)
+
+Añadimos el parámetro show para poder ver las contraseñas que hemos descifrado 
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/859ec72d-4ee3-44dc-aa71-74251bb36a19)
 ## Actividad 6.-Configurar congeladores
 ### RollBackRx Pro
 Para usar esta aplicación tenemos que descargar la prueba gratuita de 30 días desde el siguiente enlace

@@ -45,6 +45,7 @@ nos dice el nombre de usuario y la contraseña
 Añadimos el parámetro show para poder ver las contraseñas que hemos descifrado 
 
 ![image](https://github.com/jberrod2109/seguridad2/assets/146191304/859ec72d-4ee3-44dc-aa71-74251bb36a19)
+
 ## Actividad 6.-Configurar congeladores
 ### RollBackRx Pro
 Para usar esta aplicación tenemos que descargar la prueba gratuita de 30 días desde el siguiente enlace
@@ -56,6 +57,26 @@ Ejecutamos el instalador y cuando tenemos instalada la aplicación podemos ejecu
 En el momento que deseemos volver a la versión anterior es tan fácil como dirigirnos a la lista de instantáneas y seleccionar a la que queramos volver, mediante la opción rollback
 
 ![image](https://github.com/jberrod2109/seguridad2/assets/146191304/40e213ed-f7cb-46ce-ba19-eb09f145a777)
+
+## actividad 7.-GRUB.
+
+Para proteger el grub y permitir el acceso a los usuarios que necesiten acceder al sistema,para  proteger el grub tenemos que acceder al fichero 
+/etc/grub.d/00_header
+
+introducimos las siguientes líneas donde definimos el usuario y la contraseña del grub  la contraseña la podemos meter en texto plano que no sería lo recomendable lo recomendable es utilizar el comando "Sudo grub-mkpasswd-pbkdf2" para crear un fichero hash a partir de una contraseña que indiquemos 
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/646b9ad3-2759-4631-bbdd-545cf4936cb3)
+
+por último actualizamos el grub para que se apliquen los cambios 
+
+sudo update-grub
+
+ahora al iniciar el grub he intentar realizar alguna acción  nos pedirá introducir el nombre de usuario y la contraseña
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/702bd849-5951-400f-a0c3-8a38291441f1)
+
+  
+
 
 
 

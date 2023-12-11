@@ -42,5 +42,22 @@ gpg --list-sign
 
 ![image](https://github.com/jberrod2109/seguridad2/assets/146191304/84b65fd7-9567-41b0-8f13-5af4313d27be)
 
+# Tarea 2: Correo seguro con evolution/thunderbird (2 puntos)
+
+Descargamos el administrador de correo y configuramos  el correo 
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/5f497a58-2abd-41c7-a1c7-4427d1ab2c96)
+y en preferencias del editor  añadimos la firma 
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/c37c37d1-517e-4f75-b831-ab38b8b0614f)
+
+###Tarea 3: Integridad de ficheros
+
+para validar el contenido de la imagen lo realizaremos mediante el comando 
+
+sha512sum -c SHA512SUMS 2> /dev/null | grep netinst
+
+
+Previamente nos hemos descargado la iso 
 
 

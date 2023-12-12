@@ -112,6 +112,33 @@ Para importarla  de nuevo al sistema
 
 gpg --import-options import-show --import pgp.rediris.es  --recv-keys E90F79E3DB5715B250665E2A2E0EBBEBF6DD95C
 
+##Tarea 5: Cifrado asimétrico con openssl 
+
+1. Genera un par de claves (pública y privada).
+
+Para generar las claves privadas y publicas con openssh las generamos con ssh-keygen -t rsa -b 2048
+
+y podemos ver esas claves
+    -privada ~/.ssh/id_rsa
+    -pública ~/.ssh/id_rsa.pub
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/0873a888-01d4-4e02-88b5-f729bb495df3)
+
+2. Envía tu clave pública a un compañero.
 
 
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/b0a5f623-4683-4227-8695-d41058ccdbb2)
+
+
+
+3. Utilizando la clave pública cifra un fichero de texto y envíalo a tu
+compañero.
+
+sudo openssl rsautl -encrypt -inkey  ~/.ssh/id_rsa.pub
+  -pubin -in bus.pdf-out bus.ssh
+
+4. Tu compañero te ha mandado un fichero cifrado, muestra el proceso
+para el descifrado
+
+openssl rsautl -decrypt -inkey /home/jose/.ssh/id_rsa.pub  -in bus.ssh -out bus.pdf
 

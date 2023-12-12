@@ -20,3 +20,10 @@ gpg --decrypt archivo_cifrado.gpg
 
 
 2. Realiza el mismo ejercicio pero obteniendo una firma ASCII
+gpg --detach-sign -a tu_archivo.pdf
+
+![image](https://github.com/jberrod2109/seguridad2/assets/146191304/59e1a8f6-e646-43a2-90a2-e1abc1acbd40)
+
+
+
+
